@@ -9,9 +9,9 @@
 TFT_eSPI tft = TFT_eSPI();
 Servo resultServo; 
 
-const char* ssid = "Barnard Guest";
-const char* password = "";
-const char* apiKey = "92b9939b-890d-4985-888c-4690a6daf17a";
+const char* ssid = "YOUR WIFI";
+const char* password = "YOUR WIFI PASSWORD";
+const char* apiKey = "Add personal API key";
 
 // SERVO DIAL POSITIONS
 const int WIN_ANGLE = 45;
