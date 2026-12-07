@@ -57,7 +57,7 @@ Here is a short demonstration of the scoreboard and servo in action:
 
 ### Hardware Assembly
 
-![Hardware Assembly](images/hardware-assembly-side.jpg)
+![Hardware Assembly](images/hardware-assembly-side.png)
 
 ### Onshape Design
 
