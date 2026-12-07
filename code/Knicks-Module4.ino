@@ -80,7 +80,7 @@ void setup() {
     if (!error) {
       JsonObject latestGame;
 
-      // FIND THE LATEST KNICKS GAME
+      // THE LATEST KNICKS GAME
       for (JsonObject game : doc["data"].as<JsonArray>()) {
         if (latestGame.isNull() ||
             strcmp(game["date"] | "", latestGame["date"] | "") > 0) {
@@ -161,13 +161,11 @@ void setup() {
 
         tft.fillScreen(navy);
 
-        // HEADER
         tft.fillCircle(10, 12, 3, TFT_GREEN);
 
         tft.setTextColor(TFT_LIGHTGREY, navy);
         tft.drawString("NYK GAME CENTER", 19, 8, 1);
 
-        // FINAL / LIVE BOX
         String badgeText = "FINAL";
 
         if (statusState == "in_progress") {
@@ -182,7 +180,6 @@ void setup() {
         tft.setTextColor(TFT_WHITE, TFT_RED);
         tft.drawCentreString(badgeText, 212, 10, 1);
 
-        // HEADER DIVIDER
         tft.drawFastHLine(5, 29, 230, accentBlue);
 
         // TEAM NAMES
@@ -192,15 +189,12 @@ void setup() {
         tft.setTextColor(TFT_GREEN, navy);
         tft.drawRightString(opponent, 233, 38, 2);
 
-        // SCORES
         tft.setTextColor(TFT_WHITE, navy);
         tft.drawString(String(knicksScore), 7, 59, 4);
         tft.drawRightString(String(opponentScore), 233, 59, 4);
 
-        // FOOTER DIVIDER
         tft.drawFastHLine(5, 106, 230, accentBlue);
 
-        // FOOTER TEXT
         tft.setTextColor(TFT_LIGHTGREY, navy);
         tft.drawString("MSG - NEW YORK", 7, 115, 1);
 
