@@ -53,7 +53,7 @@ Here is a short demonstration of the scoreboard and servo in action:
 
 ### Scoreboard Display
 
-![Scoreboard Display](images/knicks-scoreboard.jpg)
+![Scoreboard Display](images/knicks-scoreboard.png)
 
 ### Hardware Assembly
 
@@ -73,7 +73,7 @@ Here is a short demonstration of the scoreboard and servo in action:
 
 ### 3D Printing
 
-![Cura Print Settings](images/cura-print-settings.png)
+![Cura Print Settings](images/cura-print-settings.jpeg)
 
 
 ## AI Support Used
