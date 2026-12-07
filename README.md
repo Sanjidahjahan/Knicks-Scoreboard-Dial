@@ -49,29 +49,40 @@ Here is a short demonstration of the scoreboard and servo in action:
 ![Project Demo](project-demo.gif)
 
 
+
 ## Visual Designs
 
 ### Scoreboard Display
+
+The TTGO display shows the Knicks' score, their opponent's score, and the final game status.
 
 ![Scoreboard Display](images/knicks-scoreboard.png)
 
 ### Hardware Assembly
 
+A side view of the assembled project showing how the SG90 servo is mounted underneath the display.
+
 ![Hardware Assembly](images/hardware-assembly-side.png)
 
 ### Onshape Design
 
-[View the Onshape 3D Design](https://cad.onshape.com/documents/07e330c8527578d1b13bce04/w/20f74e2efaee1405556ac881/e/250894247e1d3a03558ff861?renderMode=0&uiState=6b17375e9a86573994d31621)
+[Click to view the Onshape 3D Design](https://cad.onshape.com/documents/07e330c8527578d1b13bce04/w/20f74e2efaee1405556ac881/e/250894247e1d3a03558ff861?renderMode=0&uiState=6b17375e9a86573994d31621)
 
 #### Front View
+
+The front view of my custom servo horn designed in Onshape.
 
 ![Front View](images/onshape-front-servo-horn.png)
 
 #### Back View
 
+The back view showing the servo attachment.
+
 ![Back View](images/onshape-back-servo-horn.png)
 
 ### 3D Printing
+
+The Cura slicer settings used to prepare my custom servo horn for 3D printing.
 
 ![Cura Print Settings](images/cura-print-settings.jpeg)
 
